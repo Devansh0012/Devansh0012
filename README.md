@@ -1,7 +1,7 @@
 <h1 align="center">Devansh Dubey</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?size=18&duration=3200&pause=800&center=true&vCenter=true&width=520&lines=Backend+Engineer;Systems+%26+Infrastructure;Builder+at+Portkey+AI;Simple+things%2C+done+well." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?size=18&duration=3200&pause=800&center=true&vCenter=true&width=520&lines=Backend+Engineer;Systems+%26+Infrastructure;AI+Infrastructure;Simple+things%2C+done+well." alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -17,13 +17,29 @@
 
 I spend most of my time learning about systems and figuring out why something that *should* work… doesn’t.
 
-Currently building at **Portkey AI**.  
-Mostly working around APIs, infra, and the fun parts of networking that only show up in production.
+I’m a software engineer at **Palo Alto Networks**, working on AI gateways, MCP infrastructure, and the bugs that only show up in production.
 
 I enjoy:
 - tracing bugs across layers until they stop hiding  
 - making systems a little more predictable than they were yesterday  
 - removing unnecessary complexity (and occasionally adding the right kind)
+
+---
+
+### What happens when 60,000 webhooks arrive in under three minutes?
+
+At Docxster, one slow task could hold up everyone in a shared queue. Splitting work by tenant kept one customer’s burst from clogging the whole pipeline. When workers fell behind, the gateway accepted less work instead of piling on retries.
+
+```mermaid
+flowchart TD
+    A["Webhook burst"] --> B["Gateway: limit intake"]
+    B --> C["Route by tenant"]
+    C --> D["Per-tenant priority queues"]
+    D --> E["Workers"]
+    E -.->|Signal when overloaded| B
+```
+
+[Read the queue redesign](https://www.devanshdubey.com/blog/resilient-queues) · [See how I built the file upload API](https://www.devanshdubey.com/blog/docxster-drive-architecture)
 
 ---
 
@@ -40,14 +56,3 @@ I enjoy:
 `Python` · `TypeScript` · `Go` · `Node.js` · `Fastify` · `Django`  
 `GraphQL` · `Kubernetes` · `Docker` · `Azure`  
 `PostgreSQL` · `MongoDB`
-
-<p align="center">
-  <img src="github-metrics.svg" alt="GitHub metrics" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=devansh0012&theme=tokyonight&hide_border=true" />
-    <img src="https://streak-stats.demolab.com/?user=devansh0012&theme=default&hide_border=true" height="165" alt="GitHub streak" />
-  </picture>
-</p>
